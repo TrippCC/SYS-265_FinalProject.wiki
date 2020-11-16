@@ -11,18 +11,18 @@ AD02:
      Password: champlain123!
 
 
-Zachary Domain Logins:
-     **Administrator**
-     Username: zmoote-adm
-     Password: Champlain123 - change at login
+#### Zachary Domain Logins:
+* Administrator 
+    * Username: zmoote-adm
+    * Password: Champlain123 - change at login
+* User
+    * Username: zmoote
+    * Password: Champlain123 - change at login
 
-     Username: zmoote
-     Password: Champlain123 - change at login
-
-Mason Domain Logins:
-     **Administrator**
-     Username: mtripp-adm
-     Password: Champlain123 - change at login
-
-     Username: mtripp
-     Password: Champlain123 - change at login
+#### Mason Domain Logins:
+* Administrator
+   * Username: mtripp-adm
+   * Password: Champlain123 - change at login
+* User
+   * Username: mtripp
+   * Password: Champlain123 - change at login
