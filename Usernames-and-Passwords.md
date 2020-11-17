@@ -14,7 +14,7 @@ AD02:
 #### Zachary Domain Logins:
 * Administrator 
     * Username: zmoote-adm
-    * Password: Champlain123 - change at login
+    * Password: Champlain123!
 * User
     * Username: zmoote
     * Password: Champlain123 - change at login
