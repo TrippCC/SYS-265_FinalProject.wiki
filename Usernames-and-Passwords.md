@@ -1,4 +1,4 @@
-DHCP01:
+DHCP01 and DHCP02:
      Username: admin
      Password: Champlain123
 
