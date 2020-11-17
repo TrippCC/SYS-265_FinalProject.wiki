@@ -10,6 +10,9 @@ AD02:
      Username: Administrator
      Password: champlain123!
 
+utility01:
+     Username: root
+     Password: Ch@mpl@1n!20
 
 #### Zachary Domain Logins:
 * Administrator 
