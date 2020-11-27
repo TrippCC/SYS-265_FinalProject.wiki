@@ -2,7 +2,7 @@
 
 First, make sure to go into the settings and make network adapter 2 part of the LAN.
 
-Select the setting that allows you to change the IP address is of the interfaces.
+Select the setting that allows you to change the IP address of the interfaces.
 
 EM0 and EM1 are WAN and LAN respectively. 
 
@@ -24,10 +24,10 @@ lastly do not revert to HTTP
 
 ## Setting up DHCP:
 
-On the system it self or through using PuTTy on another machine download the dhcp package:
+On the system itself or through using PuTTy on another machine download the dhcp package:
 sudo yum install dhcp
 
-Now you need manipulate the dhcp config file.
+Now you need to manipulate the dhcp config file.
 
 vi /etc/dhcp/dhcpd.conf (note you must have root-level access to open and change this file)
 
