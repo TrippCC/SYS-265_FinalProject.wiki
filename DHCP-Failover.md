@@ -1,0 +1,6 @@
+**This step allows two Microsoft DHCP servers to share service availability information with each other, providing DHCP high availability. DHCP failover works by replicating IP address leases and settings in one or more DHCP scopes from a primary DHCP server to a failover partner server.**
+
+#### DHCP Failover Configuration
+1. All of what needs to be done can be configured in Server Manager, assuming that DHCP01 and DHCP02 are both configured correctly. 
+1. Navigate to the DHCP management page in Server Manager, from there find the option that says "Configure Failover". On that page, confirm that the available scopes are the ones you want and click continue. On this next page, you want to select the server to be used in the failover relationship. For our purposes, the default settings all work fine for the rest of the way. 
+1. In order to test that everything is working properly, turn off one of the DHCP servers. Then on WKS01/02 run `ipconfig /release` and `ipconfig /renew`. If everything is configured properly, the machine should still get an IP address in the desired range. 
