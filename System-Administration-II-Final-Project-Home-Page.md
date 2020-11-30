@@ -1,7 +1,7 @@
 **On this page, you can find detailed documentation of every machine in our network. As well as the processes and steps we took to configure them.**
 
 ## Server Configuration
-* [Firewall](
+* [Firewall](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Firewall)
 * [Active Directory Servers (AD01/AD02)](
 * [DHCP Servers](https://github.com/TrippCC/SYS-265_FinalProject/wiki/DHCP-Servers)
 * [Management Servers](
