@@ -1,5 +1,5 @@
 #### First Time Setup
-1. This server is running CentOS 7, and the first thing that we done after logging in is to set a static IP address on the server. For this project, dhcp01 will be set to 172.16.1.10. This was done easily by running nmtui. From there, our configuration is as follows:
+1. This server is running CentOS 7, and the first thing that we done after logging in is to set a static IP address on the server. For this project, dhcp02 will be set to 172.16.1.11. This was done easily by running nmtui. From there, our configuration is as follows:
     1. Addresses - 172.16.1.15
     1. Gateway - 172.16.1.2
     1. DNS Servers - 172.16.1.12 & 172.16.1.12
