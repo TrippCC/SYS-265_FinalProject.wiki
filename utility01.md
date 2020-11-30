@@ -7,4 +7,5 @@
     1. Search domains - final.local
 1. Now that we have an IP address set, we can test it by running `ping 8.8.8.8` and `ping 172.16.1.14`, which tested our external and internal connections.
 1. After this, we joined the domain using documentation that is found [here](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Join-Domain---Linux).
-#### 
+#### Ansible
+TODO
