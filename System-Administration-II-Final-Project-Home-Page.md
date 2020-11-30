@@ -9,6 +9,6 @@
 
 
 ## Tools, Tables, and Other
-* [RVTM](https://github.com/TrippCC/SYS-265_FinalProject/wiki/RVTM-Plan)
+* [RVTM Plan](https://github.com/TrippCC/SYS-265_FinalProject/wiki/RVTM-Plan)
 * [IP Addressing](https://github.com/TrippCC/SYS-265_FinalProject/wiki/IP-Addressing-List)
 
