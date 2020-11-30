@@ -1,5 +1,3 @@
-**DCHP is a vital part of any internal network, as manually setting IP Addresses on a large scale is not only difficult but a waste of time and resources. By configuring this, we are setting the groundwork for a very scalable environment. Once this is enabled, any machines that join the domain will be given an address inside of the ranges we set.**
-
 #### First Time Setup
 1. This server is running CentOS 7, and the first thing that we done after logging in is to set a static IP address on the server. For this project, dhcp01 will be set to 172.16.1.10. This was done easily by running nmtui. From there, our configuration is as follows:
     1. Addresses - 172.16.1.15
