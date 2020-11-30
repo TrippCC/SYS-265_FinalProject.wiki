@@ -1,6 +1,6 @@
 **In our environment, the Firewall is what our servers use to reach the outside the internet. Failing to configure this properly can lead to issues down the line. 
 
-#### Setting up the firewall: 
+#### Setting up the Firewall
 1. First, make sure to go into the vCenter and make Network Adapter #2 part of the LAN. Network Adapter #1 should still be set to the WAN. 
 1. Select the setting that allows you to change the IP address of the interfaces.
     1. Change the WAN IP (EM0) address to 10.0.17.2
