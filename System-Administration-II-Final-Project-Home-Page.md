@@ -8,7 +8,7 @@
 * [utility01](https://github.com/TrippCC/SYS-265_FinalProject/wiki/utility01)
 
 
-## Tools, Tables, and Other
+## Tools & Tables
 * [RVTM Plan](https://github.com/TrippCC/SYS-265_FinalProject/wiki/RVTM-Plan)
 * [IP Addressing](https://github.com/TrippCC/SYS-265_FinalProject/wiki/IP-Addressing-List)
 * [Usernames and Passwords](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Usernames-and-Passwords)
