@@ -2,7 +2,7 @@
 
 ## Server Configuration
 * [Firewall](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Firewall)
-* [Active Directory Servers (AD01/AD02)](
+* [Active Directory Servers (AD01/AD02)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Active-Directory-Servers)
 * [DHCP Servers](https://github.com/TrippCC/SYS-265_FinalProject/wiki/DHCP-Servers)
 * [Management Servers](
 * [utility01](https://github.com/TrippCC/SYS-265_FinalProject/wiki/utility01)
