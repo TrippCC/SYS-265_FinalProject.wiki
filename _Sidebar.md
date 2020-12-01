@@ -9,4 +9,4 @@
 * Tools & Tables
     * [RVTM Plan](https://github.com/TrippCC/SYS-265_FinalProject/wiki/RVTM-Plan)
     * [IP Addressing](https://github.com/TrippCC/SYS-265_FinalProject/wiki/IP-Addressing-List)
-    * [Usernames/Passwords](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Usernames-and-Passwords)
+    * [Password List](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Usernames-and-Passwords)
