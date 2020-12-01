@@ -2,5 +2,3 @@
 
 * [AD01 Configuration](https://github.com/TrippCC/SYS-265_FinalProject/wiki/AD01)
 * [AD02 Configuration](https://github.com/TrippCC/SYS-265_FinalProject/wiki/AD02)
-
-![image](https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.quickmeme.com%2Fp%2F3vmihx&psig=AOvVaw0QOEfapau62Rizy-IhXSLf&ust=1606868238291000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOjy0vzAq-0CFQAAAAAdAAAAABAD)
