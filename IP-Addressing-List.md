@@ -1,4 +1,4 @@
-|     Server             | LAN IP Address |
+|Server                  | LAN IP Address |
 |------------------------|----------------|
 |Firewall (FW01)         |172.16.1.2*     |
 |Active Dir. (AD01)      |172.16.1.12     |
