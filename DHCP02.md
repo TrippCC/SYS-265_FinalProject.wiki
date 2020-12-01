@@ -17,11 +17,11 @@
 1. Now that the file is opened, enter this into the file exactly:
 ```
 subnet 172.16.1.0 netmask 255.255.255.0 {
-	(TAB)option routers 172.16.1.2;
-	(TAB)option subnet-mask 255.255.255.0;
-	(TAB)option domain-name “final.local”;
-	(TAB)option domain-name-servers 172.16.1.12 172.16.1.13;
-	(TAB)range 172.16.1.100 172.16.1.150;
+	option routers 172.16.1.2;
+	option subnet-mask 255.255.255.0;
+	option domain-name “final.local”;
+	option domain-name-servers 172.16.1.12 172.16.1.13;
+	range 172.16.1.100 172.16.1.150;
 }
 ```
 1. If everything was inputted correctly, then running `systemctl start dhcpd`, `systemctl enable dhcpd`, and `systemctl status dhcpd` should all work without any issue.
