@@ -1,5 +1,5 @@
-| **Requirement-POC** | **Test** | **Expected Results** | **Actual Results** | **Pass/Fail** |
-|---------------------|----------|----------------------|--------------------|---------------|
+| **Requirement-POC** | **Test**                | **Expected Results** | **Actual Results** | **Pass/Fail** |
+|---------------------|-------------------------|----------------------|--------------------|---------------|
 |1-William Alber:<br /><br />Redundant AD infrastructure using AD1 + AD2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via WKS1 + WKS2 + MGMT1. |1. Turn off AD1 or AD2.<br />2. Attempt to login into WKS1 or WKS2.<br />3. On MGMT1 the AD should still be able to be managed.|AD1 will turn off and AD2 will step in and control the Active Directory server.|1. WKS1 and WKS2 were both able to log in while AD1 was turned off. | Pass |
 |2-Mason Tripp:<br /><br />DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.|Turn off DHCP 1 or 2 and the other should start giving out ip addresses.|1.Turn off DHCP 1 or 2<br />2.On WKS1 or WKS2 `ipconfig /release`, `/renew` and `ipconfig /all` to check that the ip address of the DHCP server, that is still on, is shown.|WKS1 and WKS2 were still receiving IP addresses in the configured scope while only one of the DHCP servers was active.|Pass|
 
