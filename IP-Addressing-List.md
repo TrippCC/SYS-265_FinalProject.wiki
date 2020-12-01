@@ -13,5 +13,5 @@
 |File Share #1 (DFS01)   |TODO            |
 |File Share #2 (DFS02)   |TODO           |
 
-###### *Firewall server also requires a WAN address of 10.0.17.2
+###### * Firewall server also requires a WAN address of 10.0.17.2
 
