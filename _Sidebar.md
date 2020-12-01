@@ -1,5 +1,5 @@
 ## **Contents**
-* [Home](https://github.com/TrippCC/SYS-265_FinalProject/wiki/System-Administration-II-Final-Project-Home-Page)
+* [Main Page](https://github.com/TrippCC/SYS-265_FinalProject/wiki/System-Administration-II-Final-Project-Home-Page)
 * Server Configuration
     * [Firewall](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Firewall)
     * [Active Directory](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Active-Directory-Servers)
