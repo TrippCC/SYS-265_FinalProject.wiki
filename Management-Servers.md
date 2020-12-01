@@ -1,1 +1,4 @@
-todo
+**There are two management servers in our environment, they are responsible for managing all of the other servers on our network. When we need to do something on a specific server, we can log in to the management servers to accomplish our goal. One of our management servers, will also be responsible for being an Ansible controller system (MGMT02). Besides that, the configuration of these servers are very straightforward and only consist of joining to the domain and setting a static address.**
+
+* [Management Server #1 (MGMT01)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/MGMT01)
+* [Management Server #2 (MGMT02)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/MGMT02)
