@@ -1,20 +1,14 @@
-DHCP01 and DHCP02:
-     Username: admin
-     Password: Champlain123
+**Although this definitely should not be included in any type of public facing document, this document contains a list of our logins and server passwords. This is to prevent any disastrous situation where we forget our passwords and are unable to log back in to our environments.**
 
-AD01:
-     Username: Administrator
-     Password: Champlain123
+#### Mason Domain's Logins
+* Administrator
+   * Username: mtripp-adm
+   * Password: Champlain123 - change at login
+* User
+   * Username: mtripp
+   * Password: Champlain123 - change at login
 
-AD02:
-     Username: Administrator
-     Password: champlain123!
-
-utility01:
-     Username: root
-     Password: Ch@mpl@1n!20
-
-#### Zachary Domain Logins:
+#### Zachary's Domain Logins
 * Administrator 
     * Username: zmoote-adm
     * Password: Champlain123!
@@ -22,10 +16,18 @@ utility01:
     * Username: zmoote
     * Password: Champlain123 - change at login
 
-#### Mason Domain Logins:
+#### William's Domain Logins
 * Administrator
-   * Username: mtripp-adm
-   * Password: Champlain123 - change at login
+   * Username: walber-adm
+   * Password: paSSword123
 * User
-   * Username: mtripp
-   * Password: Champlain123 - change at login
+   * Username: walber
+   * Password: paSSword123
+
+#### Server Default Logins
+|Server       |Username          |Password       |
+|-------------|------------------|---------------|
+|DHCP01/02    |admin             |Champlain123   |
+|AD01         |Administrator     |Champlain123   |
+|AD02         |Administrator     |Champlain123!  |
+|utility01    |root              |Ch@mpl@1n!20   |
