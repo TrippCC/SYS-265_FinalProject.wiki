@@ -5,6 +5,7 @@
 * [Active Directory Servers (AD01/AD02)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Active-Directory-Servers)
 * [DHCP Servers (DHCP01/DHCP02)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/DHCP-Servers)
 * [Management Servers (MGMT01/MGMT02)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Management-Servers)
+* [Distributed File System (DFS01/DFS02)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Distributed-File-System-(DFS01-02))
 * [Utility Server (UTILITY01)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/utility01)
 
 
