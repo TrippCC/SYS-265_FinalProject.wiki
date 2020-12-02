@@ -4,7 +4,8 @@
     * [Firewall](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Firewall)
     * [Active Directory](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Active-Directory-Servers)
     * [DHCP](https://github.com/TrippCC/SYS-265_FinalProject/wiki/DHCP-Servers)
-    * [Management]()
+    * [Management](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Management-Servers)
+    * [DFS](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Distributed-File-System-(DFS01-02))
     * [Utility](https://github.com/TrippCC/SYS-265_FinalProject/wiki/utility01)
 * Tools & Tables
     * [RVTM Plan](https://github.com/TrippCC/SYS-265_FinalProject/wiki/RVTM-Plan)
