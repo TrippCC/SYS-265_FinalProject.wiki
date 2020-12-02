@@ -5,8 +5,6 @@
 |3-Zachary Moote:<br /><br />MGMT02 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations. You should be able to run interactive commands against all these systems.|On MGMT02, attempt to run commands on UTILITY01.|Any attempt to run commands, such as `ipconfig` or `ping 8.8.8.8`. These commands should both come back as if we were actually on UTILITY01.|todo|todo|
 |4-Mason Tripp<br /><br />UTILITY01 will be a system that you can provision with a new application via MGMT02 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to UTILIY01 using an Ansible playbook.|Using an Ansible playbook, we will install Google Chrome to UTILITY01.|Google Chrome should successfully download and install onto the given system.|todo|todo|
 |5-William Alber<br /><br />MGMT01, AD01, AD02, DFS01, DFS02 and your workstations represent your Active Directory Infrastructure.  Your domain should be your final.local. Join all windows systems to the domain and at least one of your Linux systems.|Log into each Windows system, check that the machine is on the domain through "PC Properties". Log into each Linux system, ensure that the machine is on the network by using `realm list`.|Each machine should be properly joined to the domain.|todo|todo|
-|
-
 
 
 
