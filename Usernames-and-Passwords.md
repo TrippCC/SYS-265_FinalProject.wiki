@@ -31,3 +31,4 @@
 |AD01         |Administrator     |Champlain123   |
 |AD02         |Administrator     |Champlain123!  |
 |utility01    |root              |Ch@mpl@1n!20   |
+|DFS01/02     |Administrator     |Champlain123   |
