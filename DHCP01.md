@@ -31,3 +31,8 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
     1. `firewall-cmd --add-service-dhcp --permament`
     1. `firewall-cmd --reload`
     1. `firewall-cmd --list-all`
+### Allow Windows group to gain root access
+1. This will allows all members of the security group to gain root access
+    1. With an account that already has root access use: visudo this will bring you to the page where you can grant root access
+    1. Scroll all the way to the bottom and add: %NameOfGroup@domain.local ALL=(ALL) ALL
+    1. Save and quit with :wq
