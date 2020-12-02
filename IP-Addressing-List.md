@@ -10,8 +10,8 @@
 |Docker (DOCKER01)       |172.16.1.5      |
 |Management #1 (MGMT01)  |172.16.1.14     |
 |Management #2 (MGMT02)  |172.16.1.151    |
-|File Share #1 (DFS01)   |TODO            |
-|File Share #2 (DFS02)   |TODO           |
+|File Share #1 (DFS01)   |172.16.1.115    |
+|File Share #2 (DFS02)   |172.16.1.110    |
 
 ###### * Firewall server also requires a WAN address of 10.0.17.2
 
