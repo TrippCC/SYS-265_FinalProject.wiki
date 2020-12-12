@@ -8,6 +8,11 @@
 * [Distributed File System (DFS01/DFS02)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Distributed-File-System-(DFS01-02))
 * [Utility Server (UTILITY01)](https://github.com/TrippCC/SYS-265_FinalProject/wiki/utility01)
 
+## Tasks
+* [Ansible Installations](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Ansible-Installations)
+* [Group Policy Options](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Ansible-Installations)
+* [Docker Wiki](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Docker-Wiki)
+* [Linux Admins Security Group](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Linux-Admin-Security-Group)
 
 ## Tools & Tables
 * [RVTM Plan](https://github.com/TrippCC/SYS-265_FinalProject/wiki/RVTM-Plan)
