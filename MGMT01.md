@@ -3,7 +3,7 @@
     1. Addresses - 172.16.1.15
     1. Gateway - 172.16.1.2
     1. DNS Servers - 172.16.1.12 & 172.16.1.13
-1. Now that we have the IP set, we can test it by running `ping 8.8.8.8` and `ping 172.16.1.2', which tested our external and internal connections. 
+1. Now that we have the IP set, we can test it by running `ping 8.8.8.8` and `ping 172.16.1.2`, which tested our external and internal connections. 
 1. After this we joined the domain through My PC Properties using a valid administrator account. 
 
 After this is done, MGMT01 serves as a way to connect and manage all the other servers in our network.
