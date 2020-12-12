@@ -9,7 +9,7 @@
     * [Utility](https://github.com/TrippCC/SYS-265_FinalProject/wiki/utility01)
 * Tasks
     * [Ansible](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Ansible-Installations)
-    * [GPO's](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Ansible-Installations)
+    * [GPO's](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Group-Policy-Options)
     * [Docker Wiki](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Docker-Wiki)
     * [Linux Admins](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Linux-Admin-Security-Group)
 * Tools & Tables
