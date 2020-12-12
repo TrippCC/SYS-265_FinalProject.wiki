@@ -13,6 +13,7 @@ network:
        addresses: [172.16.1.12,172.16.1.13]
 ```
 2. After saving and exiting the file, we run `sudo netplan apply` and then test the addressing by running `ping 8.8.8.8` and `ping 172.16.1.14`.
+3. After this, we joined the domain using documentation that is found [here](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Join-Domain---Linux).
 
 #### Ansible Controller Setup
 todo - ZACH
