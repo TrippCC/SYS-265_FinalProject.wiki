@@ -46,6 +46,35 @@ Then on wks01 and wks02 "gpupdate /force" on cmd and then you should be able to 
 Resource: https://thesysadminchannel.com/how-to-enable-remote-desktop-via-group-policy-gpo/ 
 
 #### Wallpaper
+First you must create a shared folder that will hold the image that you would like the desired users to have.
 
+on mgmt01 > Server Manager > File and Storage Services > Shares
+Right click on ad01 > new share 
+
+SMB Share - Quick
+
+location -> ad01
+
+Share name: Desktop Background
+
+Select the parties that you want to be able to access the share and Finish
+
+On file explorer move the desired image file to the share location which should be:
+\\ad01.domain.local\Desktop Background
+
+Similarly to last on create and New OU call it Desktop Background and move the desired users into the group.
+
+Then go into tools > Group Policy Management
+
+Create a new GPO in the OU you just created and call it Desktop Background
+
+right-click and edit the gpo
+
+User Configuration > Polices > Administrative Templates > Desktop > Desktop 
+then double click the Desktop Wallpaper.
+
+check enabled and then check fill
+
+Make sure to sign into wks01 or wks02 with one of the users that is in the Desktop Background OU and right click on the desktop and click personalize you should be able to see the background in the thumbnail
 
 #### DFS Shares
