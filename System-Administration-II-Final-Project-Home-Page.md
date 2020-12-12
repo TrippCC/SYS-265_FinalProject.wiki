@@ -10,7 +10,7 @@
 
 ## Tasks
 * [Ansible Installations](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Ansible-Installations)
-* [Group Policy Options](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Ansible-Installations)
+* [Group Policy Options](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Group-Policy-Options)
 * [Docker Wiki](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Docker-Wiki)
 * [Linux Admins Security Group](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Linux-Admin-Security-Group)
 
