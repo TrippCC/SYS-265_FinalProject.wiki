@@ -44,3 +44,6 @@ sudo docker run -d -p 8080:80 nextcloud
 ```
 #### Nextcloud Testing
 Browse to http://172.16.1.5:8080 on one of FINAL.LOCAL's workstations
+
+#### Nextcloud Configuration
+Follow the on-screen instructions according to your preferences.
