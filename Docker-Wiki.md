@@ -1,4 +1,4 @@
-**Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications. In our environment we set up and hosted a ___________ server.**
+**Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications. In our environment we set up and hosted a Nextcloud server.**
 
 #### First Time Setup
 1. This server is running Linux Ubuntu, and the first thing we needed to do after logging in is to set a static IP address on the server. For this project, MGMT02 will be set to 172.16.1.5. This can be easily done by setting up a static netplan. We need to configure the file `/etc/netplan/99_config.yaml` to represent this. It can be done by following this:
