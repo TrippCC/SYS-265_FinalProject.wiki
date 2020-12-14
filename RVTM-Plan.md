@@ -10,10 +10,10 @@
 |8-Mason Tripp:<br /><br />  Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.| RDP from wks01 to wks02 and vice versa | Workstations should be able to RDP to each other | Workstations are able to RDP to each other | pass |
 |9-Mason Tripp:<br /><br /> Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| Log into account on a wks, check the personalization settings and see the thumbnail | Wallpaper should show up in the personalization thumbnail. | Wallpaper does show up in the personalization thumbnail. | pass|
 |10-Mason Tripp:<br /><br /> Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.| On Dfs01 and 02 show the shared file with the user profiles and directories.| User files and directories should be seen on Dfs01 and 02| User Profiles and Directories are not able to be accessed on Dfs01 and 02| fail|
-|12-William Alber<br /><br />Use Ansible to install an apt-package.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
-|13-William Alber<br /><br />Use Ansible to install a yum package.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
-|14-William Alber<br /><br /> Use Ansible to add a new Linux local user can be an SSH user or one with a password.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
-|15-William Alber<br /><br /> Use Ansible to add a new Windows domain user.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
+|12-William Alber<br /><br />Use Ansible to install an apt-package.|Use apt list --installed to verify the installation|The command will show that this package has been installed.|Cannot get ansible to successfully install the package.|Fail|
+|13-William Alber<br /><br />Use Ansible to install a yum package.|Use apt list --installed to verify the installation|The command will show that this package has been installed.|Cannot get ansible to successfully install the package.|Fail|
+|14-William Alber<br /><br /> Use Ansible to add a new Linux local user can be an SSH user or one with a password.|Run the Ansible playbook and check for new user.|New User should be able to successfuly SSH without a password.|Cannot get Ansible to successfully create a new User.|Fail|
+|15-William Alber<br /><br /> Use Ansible to add a new Windows domain user.|Check Active Directory for the new User.|New Domain user should be visible within Active Directory after running the playbook.|Cannot get Ansible to successfully create a new User.|Fail|
 
 
 
