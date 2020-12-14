@@ -19,5 +19,7 @@
 * [IP Addressing](https://github.com/TrippCC/SYS-265_FinalProject/wiki/IP-Addressing-List)
 * [Password List](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Usernames-and-Passwords)
 
-## Milestone Videos
-todo
+
+
+____
+### You can find our Milestone Videos [here](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Milestone-Videos).
