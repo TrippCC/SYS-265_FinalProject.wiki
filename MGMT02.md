@@ -16,4 +16,3 @@ network:
 3. After this, we joined the domain using documentation that is found [here](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Join-Domain---Linux).
 
 #### Ansible Controller Setup
-todo - ZACH
