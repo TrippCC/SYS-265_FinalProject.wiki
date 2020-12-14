@@ -13,8 +13,7 @@
 |12-William Alber<br /><br />Use Ansible to install an apt-package.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
 |13-William Alber<br /><br />Use Ansible to install a yum package.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
 |14-William Alber<br /><br /> Use Ansible to add a new Linux local user can be an SSH user or one with a password.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
-|15-William Alber<br /><br /> Use Ansible to add a new Windows domain user.
-|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
+|15-William Alber<br /><br /> Use Ansible to add a new Windows domain user.|Use apt list --installed to verify the installation|The command will show that this package has been installed|todo|todo|
 
 
 
