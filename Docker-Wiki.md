@@ -18,7 +18,8 @@ network:
 3. We then join the domain using the steps outlined [here](https://github.com/TrippCC/SYS-265_FinalProject/wiki/Join-Domain---Linux).
 
 #### Docker Installation
-` sudo apt update
+```
+sudo apt update
 
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
 
@@ -32,4 +33,5 @@ apt-cache policy docker-ce
 
 sudo apt install docker-ce
 
-sudo systemctl status docker `
+sudo systemctl status docker
+```
