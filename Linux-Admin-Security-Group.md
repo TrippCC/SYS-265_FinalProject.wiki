@@ -14,4 +14,6 @@ add desired users to the group by find the user > properties > memberof > add > 
 
 ### Edit the sudoers file
 
+as a user that can elevate to root, use command "visudo" to open the sudoers file and at the bottom add %
+
 
