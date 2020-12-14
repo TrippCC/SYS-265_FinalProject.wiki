@@ -78,4 +78,4 @@ check enabled and then check fill
 Make sure to sign into wks01 or wks02 with one of the users that is in the Desktop Background OU and right click on the desktop and click personalize you should be able to see the background in the thumbnail
 
 #### DFS Shares
-We were unable to get the DFS sharing to work on our network.
+We were unable to get the DFS sharing to work on our domain
